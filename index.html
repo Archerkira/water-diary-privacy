@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>饮水与如厕日记隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f2f6f1;
+      --paper: #fff;
+      --ink: #182821;
+      --secondary: #4c6258;
+      --accent: #236955;
+      --line: #d4e3d9;
+      --highlight: #e6f2eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #151b19;
+        --paper: #1e2925;
+        --ink: #e9f3ed;
+        --secondary: #bbcec4;
+        --accent: #8cd1b9;
+        --line: #40584a;
+        --highlight: #263d34;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main {
+      width: min(100% - 2rem, 46rem);
+      margin: clamp(1rem, 5vw, 3.5rem) auto;
+      padding: clamp(1.25rem, 5vw, 3rem);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+    }
+    .product { color: var(--accent); font-weight: 700; margin: 0 0 .35rem; }
+    h1, h2 { line-height: 1.35; text-wrap: balance; }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.75rem); margin: 0 0 .75rem; }
+    h2 { font-size: 1.25rem; margin: 0 0 .65rem; }
+    p { margin: .65rem 0; }
+    .scope { color: var(--secondary); margin-bottom: 1.2rem; }
+    nav {
+      margin: 1.4rem 0 .2rem;
+      padding: .65rem .95rem;
+      border-radius: .65rem;
+      background: var(--highlight);
+    }
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 1rem;
+      row-gap: .2rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: .15em; border-radius: .15rem; }
+    section { padding: 1.25rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: .9rem; }
+    section:last-child { border-bottom: 0; padding-bottom: 0; }
+    section ul { margin: .55rem 0; padding-inline-start: 1.5rem; }
+    section li + li { margin-top: .45rem; }
+    @media print {
+      body, main { color: #000; background: #fff; }
+      main { margin: 0; padding: 0; width: auto; border: 0; }
+      nav { display: none; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="product">饮水与如厕日记</p>
+      <h1>隐私政策</h1>
+      <p class="scope">适用于中国大陆 App Store 发行的 iPhone 版。</p>
+      <p>本 App 用于记录、回顾和导出你填写的饮水与如厕信息。使用日记无需注册账号，开发者不从 App 接收你的日记内容。</p>
+    </header>
+
+    <nav aria-label="隐私政策目录">
+      <ul>
+        <li><a href="#diary">本机日记</a></li>
+        <li><a href="#health">Apple 健康</a></li>
+        <li><a href="#export">小组件与导出</a></li>
+        <li><a href="#purchase">购买</a></li>
+        <li><a href="#controls">删除与联系</a></li>
+      </ul>
+    </nav>
+
+    <section id="diary">
+      <h2>日记在这台设备上处理</h2>
+      <p>你保存记录时，App 在本机保存事件类别、发生时间和录入时间。日记内容取决于你使用的入口和填写的选项。</p>
+      <ul>
+        <li>饮水记录可包含饮品类型、毫升数或水位估算值。常用饮水量、水瓶容量和上次水位用于快捷记量。</li>
+        <li>排尿记录可包含实测尿量、起夜情况和备注。排便记录可包含便形和备注。你可以只记时间和次数。</li>
+        <li>日期、数量、类别和可选补充用于在本机显示时间线、计算已记录的小计、生成报告以及完成你主动选择的操作。</li>
+      </ul>
+      <p>饮水和如厕内容可能涉及敏感健康信息，由你选择是否记录。App 不提供诊断、风险评分或补水建议，也不使用这些数据投放广告、生成广告画像或跟踪你。</p>
+      <p>本 App 不经营日记服务器，不提供日记云同步。App 将日记目录排除在系统备份之外。换机时，请以你已保存的导出文件为准。</p>
+    </section>
+
+    <section id="health">
+      <h2>按你的选择写入 Apple 健康</h2>
+      <p>白水写入默认关闭。你在 App 中开启并通过 iOS 授权后，App 才会把实填白水的毫升数和实际发生时间写入 Apple 健康。同步标识和版本仅用于辨认本 App 写入的对应样本，便于重试、更新或删除。</p>
+      <p>水位估算、茶、咖啡、排尿和排便记录留在本机日记中。App 不申请读取 Apple 健康的权限。历史白水需由你选定日期后才补写。</p>
+      <p>你可以关闭 App 设置中的写入开关，或在 Apple 健康的个人资料中选择「App」与「饮水与如厕日记」，撤回「水」的写入权限。关闭授权不影响本地记录，也不会自动删除已写入 Apple 健康的样本。你可在 Apple 健康中管理这些样本。Apple 健康自身的备份与同步由你的 Apple 系统设置管理。</p>
+    </section>
+
+    <section id="export">
+      <h2>小组件与 PDF 导出</h2>
+      <p>小组件与 App 使用同一个本机日记。小组件默认提供喝水入口。如厕入口需要你在 App 中启用并主动添加，组件上不显示日记历史或次数。</p>
+      <p>你可以选择日期、类别和是否包含备注，再预览和导出 PDF。备注默认不加入报告。文件由你在系统界面选择保存位置，或者由你自行分享。已经保存到 App 之外或传给他人的文件，由你管理。</p>
+    </section>
+
+    <section id="purchase">
+      <h2>通过 App Store 购买和恢复</h2>
+      <p>App 可免费下载并保存最多 5 条记录。一次性 App 内购买可以解锁不限条数记录。查看和管理已保存的内容无需购买。</p>
+      <p>Apple 处理付款、退款和恢复购买。本 App 通过 Apple 提供的交易验证结果判断是否解锁，并在本机保存解锁状态，供记录功能使用。App 不获取你的银行卡资料或 Apple 账户密码。</p>
+    </section>
+
+    <section id="controls">
+      <h2>保存期限、删除与联系</h2>
+      <p>本机日记保留至你删除对应记录或清除日记。你可以在日记内查看、编辑和删除记录，也可以在「设置」›「隐私」›「清除本机日记」删除全部记录。</p>
+      <p>清除会一起移除上次水位、撤销记录和待处理的健康写入任务。常用设置和已购买的解锁状态会保留。你可另行选择尝试移除本 App 已写入的 Apple 健康样本。如果系统权限不足或移除失败，相关样本可能保留，可到 Apple 健康中手动处理。你已另行保存或分享的 PDF 由你管理。</p>
+      <p id="contact" data-policy-contact="project-support">如需反馈问题或联系隐私事宜，请使用<a href="https://archerkira.github.io/water-diary-privacy/support.html">饮水与如厕日记专用支持页</a>。请勿在公开反馈中填写姓名、电话号码、日记或健康资料。</p>
+      <p>如果日记的处理方式发生变化，App 内和公开网页会提供更新后的政策。</p>
+    </section>
+  </main>
+</body>
+</html>
